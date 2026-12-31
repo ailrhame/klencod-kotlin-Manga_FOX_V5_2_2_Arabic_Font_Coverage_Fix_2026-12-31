@@ -1,0 +1,44 @@
+PASS  OCR engine failures are logged
+PASS  OCR diagnostics are surfaced
+PASS  Arabic OCR limitation is explicit
+PASS  only verified speech-bubble geometry is trusted
+PASS  all OCR lines participate in bubble mask
+PASS  rendering clips to detected bubble contour
+PASS  OCR groups require the same pixel-derived bubble identity
+PASS  proximity alone cannot merge separate bubbles
+PASS  unverified OCR candidates remain separate
+PASS  bubble identity survives translation layer persistence
+PASS  renderer groups lines by bubble identity
+PASS  mask supports local fill-color estimation
+PASS  mask verifies connected-component identity
+PASS  invalid orphan translation prototype removed
+PASS  Android module and Gradle versions match V5.2
+PASS  long source bubbles are segmented before inference
+PASS  all expected segments are required
+PASS  small Qwen model receives character reference data
+PASS  retry prompt has ordinary valid JSON quoting
+PASS  Qwen output rejects unconverted Latin characters
+PASS  GGUF file validity and RAM requirement are diagnosed
+PASS  external providers support Japanese Chinese Korean English
+PASS  LibreTranslate chunks long UTF-8 input
+PASS  MyMemory retains its conservative UTF-8 request cap
+PASS  external validator permits minority CJK/Latin when Arabic dominates
+PASS  checkpoint reader rejects empty input lists before recovery UI
+PASS  progress is refreshed on the UI thread while the home screen is visible
+PASS  chapter archive uses non-null identifier and work title fields
+PASS  checkpoint uses an atomic-write path
+PASS  checkpoint diagnostic exposes private path
+PASS  Arabic font coverage is checked
+PASS  download-only is the default network policy
+PASS  download-only blocks remote text translation
+PASS  network policy is user-configurable
+PASS  translation-layer JSON is inspected for diagnostics
+PASS  online mode requires validated Internet
+PASS  Google GTX provider is present and parsed as segmented JSON
+PASS  Google requests are bounded by UTF-8 chunk size
+PASS  Google output is validated before it is accepted
+PASS  hybrid online providers run before the Qwen rescue
+PASS  Qwen per-bubble fallback remains available without page context
+PASS  Android declares network-state access for validated connectivity
+PASS  parsed 4 XML files
+PASS  source integrity (42 checks)
